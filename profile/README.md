@@ -58,13 +58,13 @@
       <h3>M7</h3>
       42–43 DoF* full-size upper-body humanoid with two XHAND1 hands, for manipulation and data collection<br><br>
       <a href="https://github.com/roboterax/m7">Repository</a> · <a href="https://github.com/roboterax/robotera_vla">VLA baseline</a><br>
-      <a href="https://www.robotera.com/en/#/product/M7">Product page</a>
+      <a href="https://docs.cloud.robotera.com/en/manuals/M7/v1.14.0/">M7 docs</a> · <a href="https://docs.cloud.robotera.com/en/manuals/M7.1/v1.14.0/">M7.1 docs</a> · <a href="https://www.robotera.com/en/#/product/M7">Product page</a>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.robotera.com/en/#/product/L7"><img src="../images/l7.webp" width="100%" alt="L7 bipedal humanoid robot"></a>
       <h3>L7</h3>
       55-DoF full-size bipedal humanoid, 1.71 m tall, for whole-body motion and dexterous manipulation<br><br>
-      <a href="https://github.com/roboterax/humanoid-lab">Humanoid Lab</a> · <a href="https://github.com/roboterax/xbot_sdk_api">Python SDK</a><br>
+      <a href="https://docs.cloud.robotera.com/en/manuals/L7/v1.8.0/">Docs</a> · <a href="https://github.com/roboterax/humanoid-lab">Humanoid Lab</a> · <a href="https://github.com/roboterax/xbot_sdk_api">Python SDK</a><br>
       <a href="https://github.com/roboterax/ros2_sdk">ROS 2</a> · <a href="https://github.com/roboterax/models">URDF</a> · <a href="https://www.robotera.com/en/#/product/L7">Product page</a>
     </td>
     <td align="center" valign="top" width="33%">
